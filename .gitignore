@@ -1,0 +1,17 @@
+/node_modules/
+/work/
+/tmp/
+/output/
+/dist/
+/Postcards/
+/Chicago.html
+/data/cache-*/
+__pycache__/
+*.pyc
+*.zip
+*.pdf
+*.hdr
+.env*
+*.log
+.DS_Store
+Thumbs.db
